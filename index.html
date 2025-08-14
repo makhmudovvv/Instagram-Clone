@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram • Kirish</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-card">
+            <div class="logo">
+                <img src="https://www.instagram.com/static/images/web/logged_out_wordmark.png/7a252de00b20.png" alt="Instagram">
+            </div>
+
+            <form class="login-form">
+                <div class="input-group">
+                    <input type="text" id="username" placeholder=" " required>
+                    <label for="username">Telefon raqam, foydalanuvchi nomi yoki email</label>
+                </div>
+                <div class="input-group password-group">
+                    <input type="password" id="password" placeholder=" " required>
+                    <label id="password" for="password">Parol</label>
+                    <button onclick="korish()" type="button" id="togglePassword">
+                        <i id="toggleIcon" class="fas fa-eye-slash"></i>
+                    </button>
+                </div>
+                
+                <button type="submit" class="login-button">Kirish</button>
+            </form>
+
+            <div class="divider">
+                <span>YOKI</span>
+            </div>
+
+            <a href="#" class="facebook-login">
+                <i class="fab fa-facebook-square"></i>
+                <span>Facebook orqali kirish</span>
+            </a>
+
+            <a href="#" class="forgot-password">Parolni unutdingizmi?</a>
+        </div>
+
+        <div class="signup-card">
+            <p>Hisobingiz yo'qmi? <a href="#"><span>Ro'yxatdan o'ting</span></a></p>
+        </div>
+
+        <div class="app-download">
+            <p>Ilovani yuklab oling.</p>
+            <div class="app-stores">
+                <img src="https://static.cdninstagram.com/rsrc.php/v3/yz/r/c5Rp7Ym-Klz.png" alt="Google Play">
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-links">
+            <a href="#">Meta</a>
+            <a href="#">Maʼlumot</a>
+            <a href="#">Blog</a>
+            <a href="#">Ishlar</a>
+            <a href="#">Yordam</a>
+            <a href="#">API</a>
+            <a href="#">Maxfiylik</a>
+            <a href="#">Shartlar</a>
+            <a href="#">Joylar</a>
+            <a href="#">Instagram Lite</a>
+            <a href="#">Threads</a>
+            <a href="#">Kontakt yuklash</a>
+            <a href="#">Verifikatsiyalangan</a>
+        </div>
+        <div class="footer-bottom">
+            <select>
+                <option value="uz">O‘zbekcha</option>
+                <option value="en">English</option>
+                <option value="ru">Русский</option>
+            </select>
+            <p>© 2024 Instagram from Meta</p>
+        </div>
+    </footer>
+    
+    <script src="app.js"></script>
+</body>
+</html>
